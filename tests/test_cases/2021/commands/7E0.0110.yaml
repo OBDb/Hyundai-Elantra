@@ -14,6 +14,18 @@ test_cases:
     > 770.778.22BC03|f=2021-
     CAN ERROR
 - expected_values:
+    MAF: 2.91
+  response: |-
+    7E804411000F4AAAAAA
+    7E80441100102AAAAAA
+    7E80441100107AAAAAA
+    7E8044110010AAAAAAA
+    7E8044110010DAAAAAA
+    7E80441100113AAAAAA
+    7E80441100123AAAAAA
+    > 7D6.7DE.2106
+    CAN ERROR
+- expected_values:
     MAF: 2.55
   response: 7E804411000FF
 - expected_values:

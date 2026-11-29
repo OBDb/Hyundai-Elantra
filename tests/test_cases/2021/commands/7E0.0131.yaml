@@ -4,6 +4,12 @@ test_cases:
     CLR_DIST: 59
   response: 7E8044131003B
 - expected_values:
+    CLR_DIST: 6085
+  response: |-
+    7E804413117C5AAAAAA
+    > 7E2.7EA.2101
+    CAN ERROR
+- expected_values:
     CLR_DIST: 6495
   response: |-
     7E8044131195FAAAAAA
