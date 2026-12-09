@@ -706,7 +706,7 @@
   "signals": [
     {"id": "ELANTRA_VSS_V2_7E2", "path": "Movement", "fmt": {"bix": 104, "len": 16, "blsb": true, "max": 180, "min": -180, "div": 100, "sign": true, "unit": "milesPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed", "description": "Current vehicle speed"}
   ]},
-{ "hdr": "7E2", "rax": "7EA", "cmd": {"22": "E003"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2025 },
+{ "hdr": "7E2", "rax": "7EA", "cmd": {"22": "E003"}, "freq": 1, "dbgfilter": { "to": 2021, "years": [2023], "from": 2025 },
   "signals": [
     {"id": "ELANTRA_CLU_FLUID_P",       "path": "Transmission", "fmt": {"bix": 288, "len": 16, "blsb": true, "max": 64, "mul": 64, "div": 65535, "unit": "bars" }, "name": "Clutch fluid pressure"},
     {"id": "ELANTRA_ENG_CLU_P_COMMAND", "path": "Transmission", "fmt": {"bix": 328, "len": 16, "blsb": true, "max": 16, "mul": 16, "div": 65535, "unit": "bars" }, "name": "Engine clutch pressure command"}

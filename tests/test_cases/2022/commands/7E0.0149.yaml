@@ -7,6 +7,9 @@ test_cases:
     APP_D: 23.52941
   response: 7E80341493C
 - expected_values:
+    APP_D: 24.31373
+  response: 7E80341493E
+- expected_values:
     APP_D: 25.4902
   response: '7E803414941'
 - expected_values:
