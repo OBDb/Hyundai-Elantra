@@ -1,7 +1,7 @@
 model_year: 2010
 supported_commands_by_ecu:
   "7D4":
-  - 7D4.7DC.2101:ELANTRA_STEER_ANGLE_V2
+  - 7D4.7DC.2101|f=2027-;-2020:ELANTRA_STEER_ANGLE_V2
   "7DF":
   - 7DF.0104
   - 7DF.0105
